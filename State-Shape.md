@@ -13,7 +13,7 @@ store = {
                 }
         }
     },
-    allPizzaerias: {
+    allPizzerias: {
         pizzeriaId: {
             pizzaeriaData,
             user: {userData for business owner}
