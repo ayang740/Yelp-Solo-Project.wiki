@@ -1,8 +1,13 @@
 store = {
+
     session: {},
+
     pizzeriaDetail: {
+
         pizzeriaId: {
+
                 pizzeriaData,
+
                 user: {userData for business owner},
                 reviews: {
                     reviewId: {
